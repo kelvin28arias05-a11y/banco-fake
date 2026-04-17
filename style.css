@@ -1,0 +1,84 @@
+body {
+  font-family: Arial;
+  background: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+/* CARD */
+.login, .dashboard {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(239, 68, 68, 0.2);
+  animation: aparecer 0.5s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #ef4444;
+}
+
+/* INPUT */
+input {
+  width: 90%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+}
+
+/* BOTÃO */
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 95%;
+  border: none;
+  border-radius: 8px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #b91c1c;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: none;
+}
+
+#saldo {
+  margin: 20px 0;
+  font-size: 24px;
+}
+
+/* EXTRATO */
+ul {
+  margin-top: 15px;
+  text-align: left;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+li {
+  padding: 8px;
+  border-bottom: 1px solid #333;
+}
